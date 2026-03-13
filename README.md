@@ -35,7 +35,9 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  ![LeetCode Stats](https://leetcard.jacoblin.cool/sharveshsp18)
+  ## Coding Profiles
+
+- LeetCode: https://leetcode.com/sharveshsp/
 </p>
 
 ---
